@@ -1,0 +1,379 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fff;
+  color: #222;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  width: 100%;
+ 
+  color: darkorange;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 10%;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: darkorange;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.menu-bar {
+  display: flex;
+  gap: 25px;
+  text-decoration: none;
+  list-style: none;
+}
+
+.menu-bar li a {
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.menu-bar li a:hover
+{
+ color: darkorange;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.menu-bar li a.active {
+  color: black;
+  text-decoration: none;
+  text-underline-offset: 5px;
+}
+
+/* ===== Sections ===== */
+.sec1, .section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 120px 10%;
+  text-align: center;
+}
+
+/* ===== Home Section ===== */
+.sec1 {
+  flex-direction: row;
+  gap: 60px;
+  background: #fff;
+}
+
+.sec-1-1 {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sec-1-1 img {
+  width: 250px;
+  /* height: 320px; */
+  object-fit: cover;
+  border-radius: 50%;
+/* border: 8px solid darkorange; */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  background: transparent;
+}
+
+.sec-1-2 {
+  flex: 2;
+  max-width: 700px;
+  text-align: left;
+}
+
+.sec-1-2-1 {
+  font-size: 20px;
+  color: #444;
+}
+
+.sec-1-2 h1 {
+  font-size: 45px;
+  color: darkorange;
+  margin-top: 8px;
+}
+
+.sec-1-2 p {
+  margin-top: 15px;
+  line-height: 1.7;
+  font-size: 17px;
+  color: #333;
+}
+
+.btns {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btns a,
+.btns button {
+  background: darkorange;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 30px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btns a:hover,
+.btns button:hover {
+  background: black;
+}
+
+.social {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.social img {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+  transition: 0.3s;
+}
+
+.social img:hover {
+  transform: scale(1.1);
+}
+
+/* ===== About Section ===== */
+#about {
+  background: #f9f9f9;
+  padding-top: 80px;
+}
+
+#about h2 {
+  color: darkorange;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+#about p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #333;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* ===== Skills Section ===== */
+#skills {
+  background: #fff;
+  padding-top: 80px;
+}
+
+#skills h2 {
+  color: darkorange;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.skill {
+  background: #f2f2f2;
+  padding: 20px;
+  border-radius: 10px;
+  font-weight: 500;
+  border: 2px solid darkorange;
+  transition: 0.3s;
+}
+
+.skill:hover {
+  background: darkorange;
+  color: white;
+}
+
+/* ===== Projects Section ===== */
+#project {
+  background: #f9f9f9;
+  padding-top: 80px;
+}
+
+#project h2 {
+  color: darkorange;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.project-card h3 {
+  color: darkorange;
+  margin-bottom: 10px;
+}
+
+/* ===== Contact Section ===== */
+#contact {
+  background: #fff;
+  padding-top: 80px;
+}
+
+#contact h2 {
+  color: darkorange;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+#contact p {
+  font-size: 17px;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.contact-form button {
+  background: darkorange;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 30px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: black;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+  text-align: left;
+  max-width: 400px;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+}
+
+.contact-info a {
+  color: darkorange;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .menu-bar {
+    display: none;
+    flex-direction: column;
+    background: #111;
+    position: absolute;
+    top: 65px;
+    right: 10%;
+    width: 200px;
+    border-radius: 8px;
+    text-align: center;
+  }
+
+  .menu-bar.active {
+    display: flex;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .sec1 {
+    flex-direction: column;
+    text-align: center;
+    padding: 100px 5%;
+  }
+
+  .sec-1-1 img {
+    width: 250px;
+    height: 250px;
+  }
+
+  .sec-1-2 h1 {
+    font-size: 36px;
+  }
+}

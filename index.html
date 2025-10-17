@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NUNAVATH SUMAN | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">NUNAVATH SUMAN</div>
+    <div class="menu-icon" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </div>
+    <ul class="menu-bar" id="menuList">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#project">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section class="sec1" id="home">
+    <div class="sec-1-1">
+      <img src="/portfolio/assets/sumanphoto.jpg" alt="Suman Photo" />
+    </div>
+    <div class="sec-1-2">
+      <span class="sec-1-2-1">Hello, I'm</span>
+      <h1>NUNAVATH SUMAN</h1>
+      <p>
+       I have recently completed my Bachelor of Technology in Information Technology from Anurag University, 
+and I am seeking a suitable role where I can apply my technical skills, knowledge, and experience to 
+contribute to the growth of the organization while enhancing my own professional development. 
+      </p>
+      <div class="btns">
+        <a href="/portfolio/assets/Suman_Nunavath_Resume.pdf" download>Download CV</a>
+        <button onclick="window.location.href='tel:+917780331273'">Contact Info</button>
+      </div>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/suman-nunavath-a87bba266/" target="_blank"><img src="/portfolio/assets/linkedin.png" alt="LinkedIn" /></a>
+        <a href="https://github.com/nunavathsuman05" target="_blank"><img src="/portfolio/assets/github.png" alt="GitHub" /></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      I have hands-on experience building web applications using Core Java, JDBC, Servlets, JSP, and MySQL. I also enjoy creating clean, responsive UIs with HTML5 and CSS3. I’m passionate about solving problems with clean code and always curious to learn new technologies.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="skill">Java</div>
+      <div class="skill">SQL</div>
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JDBC</div>
+      <div class="skill">Servlet & JSP</div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="project" class="section">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Library Management System (Console-based)</h3>
+        <p>Java | OOPs | Eclipse IDE</p>
+      </div>
+      <div class="project-card">
+        <h3>Online Library Management System (Web-based)</h3>
+        <p>Java | JDBC | Servlet | JSP | MySQL</p>
+      </div>
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>HTML | CSS | JavaScript | Responsive Design</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <p>Feel free to reach out for collaboration, projects, or just to say hello!</p>
+
+    <div class="contact-container">
+      <form action="https://formspree.io/f/mkgnjrbv" method="POST" class="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+
+      <div class="contact-info">
+        <p><strong>Email:</strong> <a href="mailto:sumannayak0077@gmail.com">sumannayak0077@gmail.com</a></p>
+        <p><strong>Phone:</strong> <a href="tel:+917780331273">+91 7780331273</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/suman-nunavath-a87bba266/" target="_blank">suman-nunavath</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/nunavathsuman05" target="_blank">nunavathsuman05</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Nunavath Suman. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("menuList").classList.toggle("active");
+    }
+
+    // Highlight active section link
+    const sections = document.querySelectorAll(".section, .sec1");
+    const navLinks = document.querySelectorAll(".menu-bar li a");
+
+    window.addEventListener("scroll", () => {
+      let current = "";
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 80;
+        if(scrollY >= sectionTop) current = section.getAttribute("id");
+      });
+      navLinks.forEach(link => {
+        link.classList.remove("active");
+        if(link.getAttribute("href").includes(current)) link.classList.add("active");
+      });
+    });
+  </script>
+</body>
+</html>
